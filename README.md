@@ -1,0 +1,1 @@
+Catalogo de filmes e series, é um projeto para recomendarmos nossos filmes e series preferidos a outras pessoas, assim fazendo com que tanto nossas memorias, quanto lembranças felizes sejam compartilhadas, nem todos os filmes que são importantes para mim e fazem meu coração quentinho são populares, muitosd de meus filmes preferidos são antigos e pouco conhecidos atualmente.  
